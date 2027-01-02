@@ -20,7 +20,7 @@
   <parent>
     <artifactId>arquillian-drone-build</artifactId>
     <groupId>org.jboss.arquillian.extension</groupId>
-    <version>3.0.2.Final-SNAPSHOT</version>
+    <version>3.0.2-jan1</version>
     <relativePath>../../drone-build/pom.xml</relativePath>
   </parent>
   <modelVersion>4.0.0</modelVersion>
